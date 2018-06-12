@@ -18,6 +18,10 @@ public class  Dog extends  Animal{
 public void eat(){
 System.out.println("我吃骨头。。。");
     }
+    public void run(){
+        System.out.println("我会跑");
+     }
+   }
 }
 
 public static void main(String args[]){
