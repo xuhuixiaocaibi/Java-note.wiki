@@ -32,3 +32,4 @@ a.eat();
 //我吃鱼。。。
 //我吃骨头。。。
 
+这就是向上转型，Animal animal = new Cat();将子类对象Cat转化为父类对象Animal。这个时候animal这个引用调用的方法是子类方法。
