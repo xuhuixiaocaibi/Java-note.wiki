@@ -37,3 +37,7 @@ a.eat();
 //我吃骨头。。。
 
 这就是向上转型，Animal animal = new Cat();将子类对象Cat转化为父类对象Animal。这个时候animal这个引用调用的方法是子类方法。
+
+转型过程中需要注意的问题:
+向上转型时，子类单独定义的方法会丢失。比如上面Dog类中定义的run方法，当animal引用指向Dog类实例时是访问不到run方法的，animal.run()会报错。
+子类引用不能指向父类对象。Cat c = (Cat)new Animal()这样是不行的。
